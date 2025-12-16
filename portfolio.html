@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projects and Services by Khang.">
+    <title>Portfolio | Khang's Portfolio</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-bottom: 80px;
+        }
+
+        .service-card {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 20px;
+            border: 1px solid var(--border-color);
+            text-align: center;
+            backdrop-filter: blur(10px);
+            transition: transform 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-icon {
+            font-size: 2.5rem;
+            color: var(--accent-color);
+            margin-bottom: 20px;
+        }
+
+        .service-card h3 {
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+        }
+
+        .service-card p {
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        [data-theme="dark"] .service-card p {
+            color: #aaa;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <header>
+        <div class="logo"><a href="index.html"><span>Khang's Portfolio</span></a></div>
+        <button id="theme-toggle" class="theme-toggle hover-target"><i class="fas fa-adjust"></i>
+            <span>Display</span></button>
+    </header>
+
+    <div class="mac-dock-container">
+        <nav class="mac-dock">
+            <a href="index.html" class="dock-item hover-target"><i class="fas fa-home"></i></a>
+            <a href="about.html" class="dock-item hover-target"><i class="fas fa-user"></i></a>
+            <a href="portfolio.html" class="dock-item active hover-target"><i class="fas fa-folder-open"></i></a>
+            <a href="blog.html" class="dock-item hover-target"><i class="fas fa-newspaper"></i></a>
+            <a href="contact.html" class="dock-item hover-target"><i class="fas fa-paper-plane"></i></a>
+        </nav>
+    </div>
+
+    <section id="projects" class="content-section">
+        <h2 class="section-title">Expertise & Services</h2>
+        <div class="services-grid reveal">
+            <div class="service-card">
+                <i class="fas fa-code service-icon"></i>
+                <h3>Web Development</h3>
+                <p>Building responsive, fast, and SEO-friendly websites using modern technologies like HTML5, CSS3, and
+                    JavaScript.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-paint-brush service-icon"></i>
+                <h3>UI/UX Design</h3>
+                <p>Designing intuitive and aesthetic user interfaces that provide a seamless user experience.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-database service-icon"></i>
+                <h3>Data Analysis</h3>
+                <p>Analyzing datasets to derive meaningful insights using Python, Pandas, and Matplotlib.</p>
+            </div>
+        </div>
+
+        <h2 class="section-title">Selected Works</h2>
+        <div class="search-wrapper reveal">
+            <input type="text" id="projectSearch" class="hover-target" placeholder="Search projects...">
+        </div>
+        <div class="project-grid" id="projectGrid">
+            <article class="project-card reveal hover-target">
+                <div class="project-image"><i class="fas fa-terminal"></i></div>
+                <div class="project-content">
+                    <h3>Student Gradebook CLI</h3>
+                    <p>A Python-based command-line tool for managing grades and calculating GPA.</p>
+                    <a href="#" class="btn-details">Details</a>
+                </div>
+            </article>
+            <article class="project-card reveal hover-target">
+                <div class="project-image"><i class="fas fa-laptop-code"></i></div>
+                <div class="project-content">
+                    <h3>Personal Portfolio</h3>
+                    <p>A multi-page static website designed with a minimalist aesthetic.</p>
+                    <a href="#" class="btn-details">Details</a>
+                </div>
+            </article>
+            <article class="project-card reveal hover-target">
+                <div class="project-image"><i class="fas fa-chart-line"></i></div>
+                <div class="project-content">
+                    <h3>Data Visualization</h3>
+                    <p>An analytical project using Matplotlib and Pandas to visualize sales trends.</p>
+                    <a href="#" class="btn-details">Details</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Simple Footer -->
+    <div class="footer-nav" style="margin: 0 10vw 40px 10vw;">
+        <span>© 2025 Khang.</span>
+        <span>Asia University</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

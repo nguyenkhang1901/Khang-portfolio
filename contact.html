@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Khang.">
+    <title>Contact | Khang's Portfolio</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <header>
+        <div class="logo"><a href="index.html"><span>Khang's Portfolio</span></a></div>
+        <button id="theme-toggle" class="theme-toggle hover-target"><i class="fas fa-adjust"></i>
+            <span>Display</span></button>
+    </header>
+
+    <div class="mac-dock-container">
+        <nav class="mac-dock">
+            <a href="index.html" class="dock-item hover-target"><i class="fas fa-home"></i></a>
+            <a href="about.html" class="dock-item hover-target"><i class="fas fa-user"></i></a>
+            <a href="portfolio.html" class="dock-item hover-target"><i class="fas fa-folder-open"></i></a>
+            <a href="blog.html" class="dock-item hover-target"><i class="fas fa-newspaper"></i></a>
+            <a href="contact.html" class="dock-item active hover-target"><i class="fas fa-paper-plane"></i></a>
+        </nav>
+    </div>
+
+    <section id="contact" class="content-section">
+        <h2 class="section-title">Get in Touch</h2>
+        <div class="contact-layout">
+            <div class="contact-info reveal">
+                <h2 style="font-size: 4rem; font-weight: 800; text-transform: uppercase; line-height: 1;">Let's
+                    work<br>together.</h2>
+                <div class="contact-details">
+                    <a href="mailto:nguyenkhang190107@gmail.com" class="contact-item hover-target">
+                        <i class="fas fa-envelope"></i><span>My email</span>
+                    </a>
+                    <a href="https://www.facebook.com/quocnguyenkhang.nguyen.9" target="_blank"
+                        class="contact-item hover-target">
+                        <i class="fab fa-facebook"></i><span>My Facebook</span>
+                    </a>
+                    <a href="https://www.instagram.com/khangnguyenquocnguyen/?next=%2Fkhangnguyenquocnguyen%2F%3Figsh%3DZDl3N2RwdjZla3p6"
+                        target="_blank" class="contact-item hover-target">
+                        <i class="fab fa-instagram"></i><span>My Instagram</span>
+                    </a>
+                </div>
+            </div>
+            <div class="contact-form-wrapper reveal">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" class="hover-target" placeholder="Your Name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" class="hover-target" placeholder="Your Email">
+                        <span class="error-msg" id="emailError">Invalid email address.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="4" class="hover-target"
+                            placeholder="Tell me about your project..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-details hover-target"
+                        style="border:none; cursor:pointer; width: 100%;">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Simple Footer -->
+    <div class="footer-nav" style="margin: 0 10vw 40px 10vw;">
+        <span>© 2025 Khang.</span>
+        <span>Asia University</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

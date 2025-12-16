@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- --- SEO BASICS --- -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Khang, a Creative Developer at Asia University.">
+    <meta name="author" content="Khang">
+    <title>Khang | Portfolio</title>
+
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <header>
+        <div class="logo"><a href="index.html"><span>Khang's Portfolio</span></a></div>
+        <button id="theme-toggle" class="theme-toggle hover-target"><i class="fas fa-adjust"></i>
+            <span>Display</span></button>
+    </header>
+
+    <div class="mac-dock-container">
+        <nav class="mac-dock">
+            <a href="index.html" class="dock-item active hover-target"><i class="fas fa-home"></i></a>
+            <a href="about.html" class="dock-item hover-target"><i class="fas fa-user"></i></a>
+            <a href="portfolio.html" class="dock-item hover-target"><i class="fas fa-folder-open"></i></a>
+            <a href="blog.html" class="dock-item hover-target"><i class="fas fa-newspaper"></i></a>
+            <a href="contact.html" class="dock-item hover-target"><i class="fas fa-paper-plane"></i></a>
+        </nav>
+    </div>
+
+    <!-- HERO WITH ORBITAL PLANET (Shifted Right) -->
+    <section id="hero">
+        <div id="canvas-container"></div>
+        <div class="hero-content">
+            <h1>Think<br>Different.</h1>
+            <p>Creative Developer & Tech Enthusiast</p>
+        </div>
+    </section>
+
+
+    <!-- Simple Footer for Home -->
+    <div class="footer-nav home-footer"
+        style="position: fixed; bottom: 0; width: 100%; border: none; padding: 10px 20px; margin: 0; pointer-events: none; z-index: 100; font-size: 0.8rem; background: transparent;">
+        <span style="float: left;">© 2025 Khang.</span>
+        <span style="float: right;">Asia University</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

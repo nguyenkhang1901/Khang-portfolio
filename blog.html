@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Khang's Blog - Tech news and updates.">
+    <title>Blog | Khang's Portfolio</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .blog-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+            max-width: 800px;
+        }
+
+        .blog-card {
+            background: var(--card-bg);
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+            transition: transform 0.3s;
+            backdrop-filter: blur(10px);
+        }
+
+        .blog-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .blog-img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            background-color: #333;
+        }
+
+        .blog-content {
+            padding: 30px;
+        }
+
+        .blog-meta {
+            font-size: 0.85rem;
+            color: var(--accent-color);
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .blog-title {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            line-height: 1.3;
+        }
+
+        .blog-excerpt {
+            color: #666;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        [data-theme="dark"] .blog-excerpt {
+            color: #bbb;
+        }
+
+        .read-more {
+            color: var(--text-color);
+            font-weight: 600;
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <header>
+        <div class="logo"><a href="index.html"><span>Khang's Portfolio</span></a></div>
+        <button id="theme-toggle" class="theme-toggle hover-target"><i class="fas fa-adjust"></i>
+            <span>Display</span></button>
+    </header>
+
+    <div class="mac-dock-container">
+        <nav class="mac-dock">
+            <a href="index.html" class="dock-item hover-target"><i class="fas fa-home"></i></a>
+            <a href="about.html" class="dock-item hover-target"><i class="fas fa-user"></i></a>
+            <a href="portfolio.html" class="dock-item hover-target"><i class="fas fa-folder-open"></i></a>
+            <a href="blog.html" class="dock-item active hover-target"><i class="fas fa-newspaper"></i></a>
+            <a href="contact.html" class="dock-item hover-target"><i class="fas fa-paper-plane"></i></a>
+        </nav>
+    </div>
+
+    <section id="blog" class="content-section">
+        <h2 class="section-title">Latest News</h2>
+        <div class="blog-grid reveal">
+            <!-- Sample Post 1 -->
+            <article class="blog-card">
+                <img src="https://via.placeholder.com/800x400/222/fff?text=Tech+News" alt="Tech Setup" class="blog-img">
+                <div class="blog-content">
+                    <div class="blog-meta">December 14, 2025 • Technology</div>
+                    <h3 class="blog-title">The Future of Minimalist Web Design</h3>
+                    <p class="blog-excerpt">
+                        As web technologies evolve, the trend towards minimalism continues to grow. In this post, we
+                        explore how clean aesthetics and performance-first engineering are shaping the modern web. We
+                        look at the rise of "un-design" and how frameworks like Three.js allow for subtle yet immersive
+                        experiences.
+                    </p>
+                    <a href="#" class="read-more hover-target">Read Article</a>
+                </div>
+            </article>
+
+            <!-- Sample Post 2 -->
+            <article class="blog-card">
+                <img src="https://via.placeholder.com/800x400/444/fff?text=Coding" alt="Coding" class="blog-img">
+                <div class="blog-content">
+                    <div class="blog-meta">November 20, 2025 • Coding</div>
+                    <h3 class="blog-title">Why I Chose Python for Data Analysis</h3>
+                    <p class="blog-excerpt">
+                        Python has become the de-facto standard for data science. Here’s a breakdown of why libraries
+                        like Pandas and Matplotlib are indispensable tools for any aspiring data analyst.
+                    </p>
+                    <a href="#" class="read-more hover-target">Read Article</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Simple Footer -->
+    <div class="footer-nav" style="margin: 0 10vw 40px 10vw;">
+        <span>© 2025 Khang.</span>
+        <span>Asia University</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

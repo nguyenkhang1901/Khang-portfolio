@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About Khang - Creative Developer and Student at Asia University.">
+    <title>About | Khang's Portfolio</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <header>
+        <div class="logo"><a href="index.html"><span>Khang's Portfolio</span></a></div>
+        <button id="theme-toggle" class="theme-toggle hover-target"><i class="fas fa-adjust"></i>
+            <span>Display</span></button>
+    </header>
+
+    <div class="mac-dock-container">
+        <nav class="mac-dock">
+            <a href="index.html" class="dock-item hover-target"><i class="fas fa-home"></i></a>
+            <a href="about.html" class="dock-item active hover-target"><i class="fas fa-user"></i></a>
+            <a href="portfolio.html" class="dock-item hover-target"><i class="fas fa-folder-open"></i></a>
+            <a href="blog.html" class="dock-item hover-target"><i class="fas fa-newspaper"></i></a>
+            <a href="contact.html" class="dock-item hover-target"><i class="fas fa-paper-plane"></i></a>
+        </nav>
+    </div>
+
+    <section id="about" class="content-section">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-container">
+            <div class="profile-frame reveal">
+                <img src="images/profile.jpg" alt="Khang Profile" class="profile-img hover-target">
+            </div>
+            <div class="about-text reveal">
+                <h3>Hi, I'm Khang.</h3>
+                <p>I am a Semiconductor Engineering student at Asia University with a strong interest in semiconductor
+                    technology and related applications.</p>
+                <p style="margin-top: 20px; color: #666; font-size: 0.95rem; line-height: 1.8;">
+                    My journey into tech started with a curiosity for how things work behind the screen. I enjoy solving
+                    complex problems and turning ideas into reality through code. When I'm not coding, I'm exploring new
+                    technologies or refining my design skills.
+                </p>
+                <h4 style="margin-top: 30px; text-transform: uppercase; font-size: 0.9rem;">Key Skills</h4>
+                <div class="skills-grid">
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">HTML/CSS</span>
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">Data Analysis</span>
+                    <span class="skill-tag">Git</span>
+                    <span class="skill-tag">React (Basic)</span>
+                    <span class="skill-tag">UI/UX Design</span>
+                </div>
+            </div>
+        </div>
+        <div class="gallery-wrapper reveal" style="grid-column: 1 / -1; margin-top: 60px;">
+            <h3 style="margin-bottom: 30px; font-size: 1.5rem;">My Gallery</h3>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/gallery/1.jpg" alt="Gallery Image 1" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery/2.jpg" alt="Gallery Image 2" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery/3.jpg" alt="Gallery Image 3" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery/4.jpg" alt="Gallery Image 4" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery/5.jpg" alt="Gallery Image 5" loading="lazy">
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+    </div>
+
+    <!-- Simple Footer -->
+    <div class="footer-nav" style="margin: 0 10vw 40px 10vw;">
+        <span>© 2025 Khang.</span>
+        <span>Asia University</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
